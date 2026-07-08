@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-base: #0B0F14;
+  --color-surface: #131820;
+  --color-border: #232B36;
+  --color-muted: #8B98A5;
+  --color-accent: #7C6FF0;
+  --color-work: #5B9DF0;
+  --color-personal: #C97FE0;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #232b36;
+  border-radius: 999px;
+}
